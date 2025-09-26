@@ -1,0 +1,304 @@
+body {
+font-family: Arial, sans-serif;
+margin: 0;
+padding: 0;
+background-color: #FDF6EC;
+color: #333;
+line-height: 1.6;
+}
+
+.container {
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+header {
+background: #E9A634;
+color: white;
+padding: 1.5rem;
+text-align: center;
+}
+
+
+header h1 {
+margin: 0;
+font-size: 2rem;
+}
+
+
+header p {
+margin: 0.5rem 0 0;
+}
+
+
+nav {
+background: #7B5E3B;
+padding: 0.5rem;
+}
+
+nav ul {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    list-style: none;
+    padding: 0;
+    margin: 0;  
+}
+
+
+nav a {
+color: white;
+text-decoration: none;
+margin: 0 1rem;
+font-weight: bold;
+}
+
+
+nav a:hover {
+color: #E9A634;
+}
+
+h1 {
+    font-size: 32px;
+}
+
+h2 {
+    color: #7B5E3B;
+}
+
+h3 {
+    color: #333;
+    margin-right: 20px;
+}
+
+summary {
+    font-weight: bold;
+}
+
+#about {
+    margin-top: 72px;
+}
+
+#basics {
+    margin-top: 72px;
+}
+
+/* Image Cards */
+
+.group4cards {
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+}
+
+.card {
+    background-color: #ffffff;
+    margin: 0 auto;
+    width: 300px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    border: 1px solid #ccc;
+    border-radius: 10px;    
+}
+
+.card img {
+    width: 100%;
+    display: block;
+    border-radius: 10px 10px 0 0;
+}
+
+.card:hover {
+    transform: translateX(5px);
+    box-shadow: 2px 6px 12px rgba(0,0,0,0.3);
+}
+
+.insideCard {
+    padding: 0 20px;    
+}
+
+/* Tips & Tricks Section */
+
+#tips {
+    background-color: #E0E0E0;
+    border-radius: 5px;
+    margin-top: 72px;
+    padding: 50px;
+}
+
+.wholeIcons {
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+}
+
+.iconSection {
+    background-color: #ffffff;
+    padding: 20px;
+    border-radius: 10px;
+   
+}
+
+/* Health & Care (Accordion) Section */
+
+#care {
+    margin-top: 72px;
+}
+
+.careSection {
+    display: flex;
+    gap: 20%;
+}
+
+.careSection img {
+    height: 500px;
+}
+
+.contentSection {
+    width: 350px;
+    display: block;
+    padding: 20px;
+    display: block;
+    background-color: #E9A634;
+}
+
+details {
+    color: white;
+    margin-bottom: 32px;
+}
+
+/* Container to hold all flip cards */
+#fun {
+    margin-top: 72px;
+}
+
+.flip-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+  padding: 20px;
+}
+
+/* Each card */
+.flip-card {
+  background: transparent;
+  width: 220px;
+  height: 150px;
+  perspective: 1000px; /* gives the 3D effect */
+  margin: auto;
+}
+
+/* Inside of card (the part that flips) */
+.flip-inner {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  transition: transform 0.6s;
+  transform-style: preserve-3d; /* lets front & back exist in 3D space */
+}
+
+/* Flip effect on hover */
+.flip-card:hover .flip-inner {
+  transform: rotateY(180deg);
+}
+
+/* Front & Back faces */
+.flip-front,
+.flip-back {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  backface-visibility: hidden; /* hides back side when flipped */
+  border: 2px solid #D4A373;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 10px;
+  text-align: center;
+}
+
+/* Front side */
+.flip-front {
+  background: #FFF7ED;
+  color: #333;
+}
+
+/* Back side */
+.flip-back {
+  background: #D4A373;
+  color: white;
+  transform: rotateY(180deg);
+}
+
+/* -------------------------
+   Training page styles (accordion using <details>)
+   ------------------------- */
+.faq details {
+  background: #ffffff;
+  border: 1px solid #E0E0E0;
+  padding: 10px;
+  border-radius: 8px;
+  margin-bottom: 8px;
+}
+
+.behav {
+    color: #333;
+}
+
+/* -------------------------
+   Lifestyle: gallery (grid) + nth-child selector
+   ------------------------- */
+.gallery {
+  display: grid; /* grid used here */
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 12px;
+  margin-top: 12px;
+}
+
+/* nth-child for odd / even styling */
+.gallery img:nth-child(odd) {
+  border-radius: 78px;             /* different border radius */
+  transform: rotate(-2deg);
+}
+
+.gallery img:nth-child(even) {
+  transform: rotate(1deg);
+}
+
+/* hover reveals clean image and scales up slightly */
+.gallery img:hover {
+  transform: scale(1.06);
+  box-shadow: 0 18px 36px rgba(0,0,0,0.18);
+  z-index: 2;
+  transition: transform 260ms ease, box-shadow 260ms ease;
+}
+
+/* toy cards with hover */
+.toy-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 12px;
+}
+
+.toy-card {
+  padding: 10px;
+  background: #ffffff;
+  border: 1px solid #E0E0E0;
+  border-radius: 10px;
+  text-align: center;
+}
+.toy-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 14px 30px rgba(0,0,0,0.08);
+  transition: transform 220ms ease;
+}
+
+/* footer */
+footer {
+  background: #7B5E3B;
+  color: #ffffff;
+  text-align: center;
+  padding: 12px;
+  margin-top: 24px;
+}
+
